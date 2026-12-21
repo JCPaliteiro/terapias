@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cinzel:wght@500;600&family=Jost:wght@400;500;600&display=swap">
 <style>
-/* Pacotes DPH · v1 · 27 out 2026. Mesmo esqueleto e cores da página das terapias (Faixa A). */
+/* Pacotes DPH · v3 · 21 dez 2026 (bónus novos, validades 3/6/9/12). v1 · 27 out 2026. Mesmo esqueleto e cores da página das terapias (Faixa A). */
 :root{
   --cream:#FBF6EC; --cream-deep:#F3EAD3; --card:#FFFFFF;
   --ink:#2A2018; --ink-soft:#5f5446;
@@ -61,6 +61,8 @@ dl div{display:flex;justify-content:space-between;gap:12px;border-top:1px solid 
 dt{color:var(--ink-soft)} dd{margin:0;font-weight:500}
 .for{font-size:16px;color:var(--ink-soft);margin:0}
 .gift{background:var(--gold-soft);border-radius:12px;padding:10px 12px;font-size:16px;margin:0}
+.gift b{font-family:var(--caps);font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-deep)}
+.gift ul{margin:4px 0 0;padding-left:18px;line-height:1.45}.gift li{margin:4px 0}
 .btn{margin-top:auto;display:block;text-align:center;font-size:16px;font-weight:600;color:#FFFDF7;text-decoration:none;border-radius:999px;padding:12px 18px;background:linear-gradient(100deg,var(--indigo-soft),var(--indigo));box-shadow:0 8px 22px rgba(46,36,84,.22)}
 .btn:hover{filter:brightness(1.08)}
 .notes{background:var(--lilac-soft);border-radius:24px;padding:30px clamp(20px,4vw,36px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
@@ -101,6 +103,7 @@ footer p{margin:0}
         <div><dt>Validade</dt><dd>3 meses</dd></div>
       </dl>
       <p class="for">Para começar um Caminho.</p>
+      <div class="gift"><b>Oferta</b><ul><li>Prioridade na marcação das sessões</li></ul></div>
       <a class="btn" data-p="3 sessões (360€)" href="#">Escolher este pacote</a>
     </article>
     <article class="pack">
@@ -109,9 +112,10 @@ footer p{margin:0}
       <dl>
         <div><dt>Por sessão</dt><dd>112€</dd></div>
         <div><dt>Poupas</dt><dd>190€ · 25%</dd></div>
-        <div><dt>Validade</dt><dd>5 meses</dd></div>
+        <div><dt>Validade</dt><dd>6 meses</dd></div>
       </dl>
       <p class="for">Para um tema ou objetivo.</p>
+      <div class="gift"><b>Oferta</b><ul><li>Prioridade na marcação das sessões</li><li><i>Mapa da tua Evolução</i>: um relatório final de todo o teu percurso</li><li>Uma mensagem entre sessões por mês*</li></ul></div>
       <a class="btn" data-p="5 sessões (560€)" href="#">Escolher este pacote</a>
     </article>
     <article class="pack">
@@ -120,9 +124,9 @@ footer p{margin:0}
       <dl>
         <div><dt>Por sessão</dt><dd>105€</dd></div>
         <div><dt>Poupas</dt><dd>315€ · 30%</dd></div>
-        <div><dt>Validade</dt><dd>7 meses</dd></div>
+        <div><dt>Validade</dt><dd>9 meses</dd></div>
       </dl>
-      <p class="gift">Oferta: o Bálsamo Divino</p>
+      <div class="gift"><b>Oferta</b><ul><li>Prioridade na marcação das sessões</li><li><i>Mapa da tua Evolução</i>: um relatório final de todo o teu percurso</li><li>Renovação ao mesmo preço, se renovares antes do fim da validade</li><li>Uma mensagem entre sessões a cada 15 dias*</li></ul></div>
       <a class="btn" data-p="7 sessões (735€)" href="#">Escolher este pacote</a>
     </article>
     <article class="pack top">
@@ -131,12 +135,13 @@ footer p{margin:0}
       <dl>
         <div><dt>Por sessão</dt><dd>≈ 97€</dd></div>
         <div><dt>Poupas</dt><dd>475€ · 35%</dd></div>
-        <div><dt>Validade</dt><dd>9 meses</dd></div>
+        <div><dt>Validade</dt><dd>12 meses</dd></div>
       </dl>
-      <p class="gift">Oferta: o Bálsamo Divino e uma meditação canalizada à tua escolha</p>
+      <div class="gift"><b>Oferta</b><ul><li>Prioridade na marcação das sessões</li><li><i>Mapa da tua Evolução</i>: um relatório final de todo o teu percurso</li><li>Renovação ao mesmo preço, se renovares antes do fim da validade</li><li>Uma mensagem entre sessões por semana*</li></ul></div>
       <a class="btn" data-p="9 sessões (875€)" href="#">Escolher este pacote</a>
     </article>
   </section>
+  <p class="for" style="text-align:center;margin:-24px auto 0;max-width:40rem;padding:0 8px;font-size:15px">* Uma mensagem escrita ou um áudio até 2 minutos, com resposta em até 48 horas úteis. As mensagens não usadas não acumulam.</p>
 
   <section class="notes" aria-label="Como funciona">
     <div><h2>Para ti e para os teus</h2><p>As sessões podem ser para ti, dirigidas a outras pessoas ou a animais, ou oferecidas. A Cura acontece noutras dimensões.</p></div>
